@@ -3,4 +3,18 @@
     <string name="hello_vikas">Hello Vikas</string>
     <string name="roll">roll</string>
     <string name="_1">1</string>
+    <string name="dice">dice</string>
+    <string name="vikas_bhagath">Vikas Bhagath</string>
+    <string name="bio">
+        About Me Page – Key Features:\n
+        • Profile Picture – with an option to update or change.\n
+        • Personalized Greeting – to create a user-friendly and engaging experience.\n
+        • Basic Details – including Name, Email, and Phone Number.\n
+        • Edit Profile – button to allow users to update their personal information.\n
+        • Help/Support – button to connect directly with the support team for quick assistance.\n
+        • Logout Option – for secure sign-out from the application.
+    </string>
+    <string name="what_is_your_nick_name">what is your nick name</string>
+    <string name="name">Name</string>
+    <string name="button">Button</string>
 </resources>
